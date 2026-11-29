@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T08:47:56.204Z",
+  "updatedAt": "2026-11-29T08:33:23.632Z",
   "sourceUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/list.do?mCode=MN214",
   "events": [
     {
@@ -41,16 +41,6 @@
       "place": "제2전시장 4(E-F)홀",
       "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16602",
       "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwLzJvZ2JjTmJnMlZWOUV4VHQ=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
-    },
-    {
-      "id": "16920",
-      "type": "이벤트·공연",
-      "title": "세바여XMC몽 무료강연",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "place": "제2전시장 5A홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16920",
-      "imageUrl": null
     },
     {
       "id": "16926",

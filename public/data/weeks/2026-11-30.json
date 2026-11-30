@@ -1,0 +1,71 @@
+{
+  "weekStart": "2026-11-30",
+  "weekEnd": "2026-12-04",
+  "title": "11월 30일 ~ 12월 4일",
+  "menus": {},
+  "sourceUrl": "https://www.bvic.kr/bvic/bbs/BBSCMML.do?_menuNo=36&bbs_id=NT_BBS_0500",
+  "updatedAt": "2026-11-30",
+  "menuImages": {
+    "stx": "/data/weeks/assets/2026-11-30/stx.png",
+    "manna": "/data/weeks/assets/2026-11-30/manna.jpg",
+    "partibox": "/data/weeks/assets/2026-11-30/partibox.jpg",
+    "schmaus": "/data/weeks/assets/2026-11-30/schmaus.jpg",
+    "jeongdam": "/data/weeks/assets/2026-11-30/jeongdam.jpg"
+  },
+  "menuSourceUrls": {
+    "stx": "https://www.bvic.kr/bvic/bbs/BBSCMML.do?_menuNo=36&bbs_id=NT_BBS_0500",
+    "partibox": "http://pf.kakao.com/_DCpLK/115383877",
+    "dawa": "https://blog.naver.com/dawafood-centum/221630046754",
+    "manna": "https://blog.naver.com/jusik1606/224453325265",
+    "dawa-qubi": "https://blog.naver.com/dawafood-qubi/221629132291",
+    "schmaus": "http://pf.kakao.com/_CiVis/115409138",
+    "jeongdam": "http://pf.kakao.com/_vKxgdn/115383042"
+  },
+  "menuBoardHtml": {
+    "dawa": "<table class=\"menu-board-table\"><tbody><tr><td>11월 30일 (월)</td><td>12월 1(화)</td><td>12월 2일 (수)</td><td>12월 3일 (목)</td><td>12월 4일 (금)</td></tr><tr><td>백미밥</td><td>백미밥</td><td>백미밥</td><td>백미밥</td><td>백미밥</td></tr><tr><td>소고기미역국</td><td>시 락 국</td><td>북 엇 국</td><td>소고기뭇국</td><td>장 우 동</td></tr><tr><td>굴소스돈불고기</td><td>고추찜닭</td><td>치킨까스</td><td>고추장돈불고기</td><td>고추간장치킨</td></tr><tr><td>궁중떡볶이</td><td>칠리탕수육</td><td>미트소스스파게티</td><td>메밀비빔국수</td><td>덮밥용강된장</td></tr><tr><td>고추장어채조림</td><td>바삭멸치볶음</td><td>맛살편육냉채</td><td>연근조림</td><td>호박어묵볶음</td></tr><tr><td>아삭고추무침</td><td>도토리묵무침</td><td>알마늘고추지</td><td>상추 / 쌈장</td><td>무말랭이무침</td></tr><tr><td>나물</td><td>나물</td><td>나물</td><td>나물</td><td>나물</td></tr><tr><td>김치</td><td>김장김치</td><td>김장김치</td><td>김장김치</td><td>김장김치</td></tr><tr><td>야채샐러드</td><td>야채샐러드</td><td>야채샐러드</td><td>야채샐러드</td><td>야채샐러드</td></tr><tr><td>탄산음료</td><td>탄산음료</td><td>탄산음료</td><td>탄산음료</td><td>탄산음료</td></tr></tbody></table>",
+    "dawa-qubi": "<table class=\"menu-board-table\"><tbody><tr><td>11월 30일 (월)</td><td>12월 1일 (화)</td><td>12월 2일 (수)</td><td>12월 3일 (목)</td><td>12월 4일 (금)</td></tr><tr><td>흑미밥 / 백미밥</td><td>흑미밥 / 백미밥</td><td>백미밥</td><td>흑미밥 / 백미밥</td><td>흑미밥 / 백미밥</td></tr><tr><td>순두부찌개</td><td>어묵무우국</td><td>미소된장국</td><td>꽃게된장국</td><td>온우동</td></tr><tr><td>파채돈불고기</td><td>간장찜닭</td><td>치킨까스 / 칠리소스</td><td>매콤제육볶음</td><td>후라이드치킨</td></tr><tr><td>비엔나야채볶음</td><td>모듬순대 (순대/허파/간)</td><td>카레라이스</td><td>콩나물밥 / 양념장</td><td>마파두부</td></tr><tr><td>비빔냉면</td><td>국물떡볶이</td><td>볶음짬뽕</td><td>계란감자샌드위치</td><td>감자채볶음</td></tr><tr><td>바삭멸치볶음</td><td>연근조림</td><td>꼬시래기무침</td><td>미역줄기볶음</td><td>오징어무우젓갈</td></tr><tr><td>아삭고추무침</td><td>야채스틱 / 쌈장</td><td>고들빼기무침</td><td>상추 / 쌈장</td><td>마늘지</td></tr><tr><td>나물</td><td>나물</td><td>나물 (오이소박이)</td><td>나물</td><td>나물</td></tr><tr><td>김치</td><td>김치</td><td>김치</td><td>김치</td><td>김치</td></tr><tr><td>야채샐러드</td><td>야채샐러드</td><td>야채샐러드</td><td>야채샐러드</td><td>야채샐러드</td></tr><tr><td>탄산음료</td><td>탄산음료</td><td>탄산음료</td><td>탄산음료</td><td>탄산음료</td></tr></tbody></table>"
+  },
+  "menuMeta": {
+    "stx": {
+      "fetchStatus": "success",
+      "fetchedAt": "2026-11-30T09:42:21.231Z",
+      "lastAttemptAt": "2026-11-30T09:42:21.231Z",
+      "periodStart": "2026-11-30",
+      "periodEnd": "2026-12-04"
+    },
+    "partibox": {
+      "fetchStatus": "success",
+      "fetchedAt": "2026-11-30T09:42:21.231Z",
+      "lastAttemptAt": "2026-11-30T09:42:21.231Z"
+    },
+    "dawa": {
+      "fetchStatus": "success",
+      "fetchedAt": "2026-11-30T09:42:21.231Z",
+      "lastAttemptAt": "2026-11-30T09:42:21.231Z"
+    },
+    "manna": {
+      "fetchStatus": "success",
+      "fetchedAt": "2026-11-30T09:42:21.231Z",
+      "lastAttemptAt": "2026-11-30T09:42:21.231Z"
+    },
+    "dawa-qubi": {
+      "fetchStatus": "success",
+      "fetchedAt": "2026-11-30T09:42:21.231Z",
+      "lastAttemptAt": "2026-11-30T09:42:21.231Z"
+    },
+    "schmaus": {
+      "fetchStatus": "success",
+      "fetchedAt": "2026-11-30T09:42:21.231Z",
+      "lastAttemptAt": "2026-11-30T09:42:21.231Z"
+    },
+    "uncle-bapcha": {
+      "fetchStatus": "failed",
+      "lastAttemptAt": "2026-11-30T09:42:21.231Z"
+    },
+    "jeongdam": {
+      "fetchStatus": "success",
+      "fetchedAt": "2026-11-30T09:42:21.231Z",
+      "lastAttemptAt": "2026-11-30T09:42:21.231Z"
+    }
+  }
+}

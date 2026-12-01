@@ -1,56 +1,276 @@
 {
-  "updatedAt": "2026-11-29T08:33:23.632Z",
+  "updatedAt": "2026-12-01T17:14:33.999Z",
   "sourceUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/list.do?mCode=MN214",
   "events": [
     {
-      "id": "16842",
+      "id": "16384",
       "type": "전시회",
-      "title": "2026 부산식품박람회 & 2026 부산 유기농.친환경.귀농귀촌박람회",
-      "startDate": "2026-11-26",
-      "endDate": "2026-11-29",
+      "title": "부산데이터위크 2026",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-02",
+      "place": "제2전시장 4B홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16384",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwL3FNQ29qcWVxdlpjOEl6dHM=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+    },
+    {
+      "id": "16952",
+      "type": "이벤트·공연",
+      "title": "부산대 80주년 기부자의 밤",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
+      "place": "누리마루",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16952",
+      "imageUrl": null
+    },
+    {
+      "id": "16776",
+      "type": "전시회",
+      "title": "2026 중소기업·소상공인 소싱박람회",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-04",
       "place": "제1전시장 1홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16842",
-      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL3Q3UzNmNnlNd01ZYU5mclM=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16776",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL09IeERyYXZwN3NUb0REOVU=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
     },
     {
-      "id": "16603",
+      "id": "15795",
       "type": "전시회",
-      "title": "2026부산가구쇼(AUT)",
-      "startDate": "2026-11-26",
-      "endDate": "2026-11-29",
-      "place": "제1전시장 2B, 3 홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16603",
-      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExLzRCVlNWbVFOcXkyVXN4VEI=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+      "title": "2026 부산국제아동도서전",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-06",
+      "place": "제1전시장 2홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=15795",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwL1E5YXpmcGNMQU4zbFhLaFQ=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
     },
     {
-      "id": "16381",
+      "id": "15798",
       "type": "전시회",
-      "title": "2026 부산 차·공예박람회",
-      "startDate": "2026-11-26",
-      "endDate": "2026-11-29",
-      "place": "제1전시장 2A홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16381",
-      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwL1Q2aVRQcVFEUGw0ZlprYUM=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+      "title": "제 25회 유라시아피스랠리와 함께하는 2026 부산국제아트페어",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-06",
+      "place": "제2전시장 4(C-F)홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=15798",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL3FoU1RMaGNjbHNLMkRzYVY=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
     },
     {
-      "id": "16602",
-      "type": "이벤트·공연",
-      "title": "해링턴마레 입주박람회(11월)",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-29",
-      "place": "제2전시장 4(E-F)홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16602",
-      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwLzJvZ2JjTmJnMlZWOUV4VHQ=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+      "id": "16385",
+      "type": "전시회",
+      "title": "파충류동반자",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-06",
+      "place": "제2전시장 4(A,B)홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16385",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL0p2SHRScXIxODVuQjBjZTc=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
     },
     {
-      "id": "16926",
+      "id": "16897",
       "type": "이벤트·공연",
-      "title": "잔나비 2026 ASIA TOUR FINAL <스웨트 앤 스타더스트> in 부산",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-29",
+      "title": "2026 NAM WOOHYUN 10th ANNIVERSARY CONCERT <식목일VI - EVER GREEN> IN BUSAN",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-06",
       "place": "오디토리움",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16926",
-      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL09nY05Fdzl3S3JiSHZvRnY=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16897",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL0V2eVRCalJXUWNvZlN3S2k=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+    },
+    {
+      "id": "16933",
+      "type": "이벤트·공연",
+      "title": "벡스코 상상체험 키즈월드",
+      "startDate": "2026-12-05",
+      "endDate": "2027-09-19",
+      "place": "제2전시장 5(B-E)홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16933",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExLzhPUlltTU1YekgxaUo3Nmk=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
+    },
+    {
+      "id": "16382",
+      "type": "이벤트·공연",
+      "title": "2026 부산브릿지마라톤",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "place": "제1전시장 3홀, 옥외전시장",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16382",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL1NqaTgyaUlDQzMyeE5nNlI=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+    },
+    {
+      "id": "16387",
+      "type": "전시회",
+      "title": "2026 비더블류씨 웨딩박람회",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-13",
+      "place": "제2전시장 5A홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16387",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL05ZM21od2x0Y284MnlJdmM=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+    },
+    {
+      "id": "16969",
+      "type": "이벤트·공연",
+      "title": "크리스마스 칸타타 25주년 스페셜 시즌",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-12",
+      "place": "오디토리움",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16969",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEyL2pwUXNJTzluc2w4M2E3d0o=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
+    },
+    {
+      "id": "15800",
+      "type": "전시회",
+      "title": "2026 부산 핸드메이드페어 윈터",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-13",
+      "place": "제1전시장 2B홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=15800",
+      "imageUrl": null
+    },
+    {
+      "id": "15801",
+      "type": "전시회",
+      "title": "2026 부산국제주류&와인박람회",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-13",
+      "place": "제1전시장 3홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=15801",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzkvOXVuckdKbDhubUFJWTVRTA==&w=440&fileRename=thumImgMiddle&fileExt=PNG"
+    },
+    {
+      "id": "15802",
+      "type": "전시회",
+      "title": "2026 케이펫페어 부산 시즌 ２",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-13",
+      "place": "제2전시장 4홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=15802",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwLzYzcGhOMnBuc3RqMm96YTc=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
+    },
+    {
+      "id": "16386",
+      "type": "이벤트·공연",
+      "title": "2026 조용필 & 위대한탄생 콘서트",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-13",
+      "place": "제1전시장 1홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16386",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwL0hVNkxPaW8yVmppUE1Cb1o=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+    },
+    {
+      "id": "16800",
+      "type": "이벤트·공연",
+      "title": "뮤지컬 오디세이",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-17",
+      "place": "오디토리움",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16800",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwL041eE9UaDhIUndJYXFpY3Q=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+    },
+    {
+      "id": "16844",
+      "type": "이벤트·공연",
+      "title": "2026 HRD 미래산업 인재혁신 박람회",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "place": "제2전시장 4(A-C)홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16844",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExLzJqaU9xOGFyNkc5b2lidno=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
+    },
+    {
+      "id": "16481",
+      "type": "이벤트·공연",
+      "title": "대연 디아이엘 입주박람회(일반)_1차",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-20",
+      "place": "제2전시장 4(C~E)홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16481",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwL3pIa0wyemtKcWNDanliMTU=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+    },
+    {
+      "id": "16805",
+      "type": "이벤트·공연",
+      "title": "해링턴 마레 입주박람회",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-20",
+      "place": "제2전시장 5A홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16805",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwL1Fpd09BUU8zR3BSZndkTjQ=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
+    },
+    {
+      "id": "16846",
+      "type": "전시회",
+      "title": "부산교육한마당",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-19",
+      "place": "제1전시장 3홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16846",
+      "imageUrl": null
+    },
+    {
+      "id": "16931",
+      "type": "이벤트·공연",
+      "title": "[부산] 2026 AKMU CONCERT [소문의 낙원 (Paradise of Rumors)]",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "place": "제1전시장 1,2A홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16931",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL0FRNkF0WDV4ZWoydm5qM2s=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
+    },
+    {
+      "id": "16480",
+      "type": "이벤트·공연",
+      "title": "포켓몬 카드 게임 2027코리안리그 시즌2",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "place": "제2전시장 4(A-B)홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16480",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwL1QySHI0anJqdjhsOXVOMjA=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+    },
+    {
+      "id": "16388",
+      "type": "이벤트·공연",
+      "title": "우수중소기업 및 농특산품 선물 박람회(12월)",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-28",
+      "place": "제1전시장 2B홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16388",
+      "imageUrl": null
+    },
+    {
+      "id": "16929",
+      "type": "이벤트·공연",
+      "title": "2026 이승철 40주년 콘서트 [THE VOICE : LEE SEUNG CHUL]",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "제1전시장 1,2A홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16929",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL0w1VTRRQzVKVHBYWnc0aGw=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+    },
+    {
+      "id": "15799",
+      "type": "전시회",
+      "title": "제39회 부산 드림 베이비페어",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-27",
+      "place": "제2전시장 4(A-E)홀",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=15799",
+      "imageUrl": null
+    },
+    {
+      "id": "16838",
+      "type": "이벤트·공연",
+      "title": "자우림 단독 콘서트 [MIDNIGHT EXPRESS 2026-2027] - 부산",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-25",
+      "place": "오디토리움",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16838",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwL2VBUkFabDRXTHp6QlFSTkI=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+    },
+    {
+      "id": "16540",
+      "type": "이벤트·공연",
+      "title": "2026 무명전설 전국투어 콘서트 - 부산앵콜",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "place": "오디토리움",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16540",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzgvUTFHTkFTYUZ4ZmtxZ3hrRQ==&w=440&fileRename=thumImgMiddle&fileExt=JPG"
     }
   ]
 }

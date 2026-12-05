@@ -1,17 +1,7 @@
 {
-  "updatedAt": "2026-12-04T01:55:20.714Z",
+  "updatedAt": "2026-12-05T08:55:15.844Z",
   "sourceUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/list.do?mCode=MN214",
   "events": [
-    {
-      "id": "16776",
-      "type": "전시회",
-      "title": "2026 중소기업·소상공인 소싱박람회",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-04",
-      "place": "제1전시장 1홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16776",
-      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL09IeERyYXZwN3NUb0REOVU=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
-    },
     {
       "id": "15795",
       "type": "전시회",
@@ -69,7 +59,7 @@
       "startDate": "2026-12-06",
       "endDate": "2026-12-06",
       "place": "제1전시장 3홀, 옥외전시장",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16382",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16382",
       "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL1NqaTgyaUlDQzMyeE5nNlI=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
     },
     {
@@ -89,7 +79,7 @@
       "startDate": "2026-12-11",
       "endDate": "2026-12-12",
       "place": "오디토리움",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16969",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16969",
       "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEyL2pwUXNJTzluc2w4M2E3d0o=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
     },
     {
@@ -189,7 +179,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-19",
       "place": "제1전시장 3홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=4&&event_seq=16846",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16846",
       "imageUrl": null
     },
     {
@@ -199,7 +189,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-20",
       "place": "제1전시장 1,2A홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=4&&event_seq=16931",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16931",
       "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL0FRNkF0WDV4ZWoydm5qM2s=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
     },
     {
@@ -209,7 +199,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-20",
       "place": "제2전시장 4(A-B)홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=4&&event_seq=16480",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16480",
       "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwL1QySHI0anJqdjhsOXVOMjA=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
     },
     {

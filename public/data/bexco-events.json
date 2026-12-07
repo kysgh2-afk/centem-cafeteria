@@ -1,47 +1,7 @@
 {
-  "updatedAt": "2026-12-06T08:41:51.147Z",
+  "updatedAt": "2026-12-07T09:40:25.692Z",
   "sourceUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/list.do?mCode=MN214",
   "events": [
-    {
-      "id": "15795",
-      "type": "전시회",
-      "title": "2026 부산국제아동도서전",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-06",
-      "place": "제1전시장 2홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=15795",
-      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwL1E5YXpmcGNMQU4zbFhLaFQ=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
-    },
-    {
-      "id": "15798",
-      "type": "전시회",
-      "title": "제 25회 유라시아피스랠리와 함께하는 2026 부산국제아트페어",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-06",
-      "place": "제2전시장 4(C-F)홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=15798",
-      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL3FoU1RMaGNjbHNLMkRzYVY=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
-    },
-    {
-      "id": "16385",
-      "type": "전시회",
-      "title": "파충류동반자",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-06",
-      "place": "제2전시장 4(A,B)홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16385",
-      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL0p2SHRScXIxODVuQjBjZTc=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
-    },
-    {
-      "id": "16897",
-      "type": "이벤트·공연",
-      "title": "2026 NAM WOOHYUN 10th ANNIVERSARY CONCERT <식목일VI - EVER GREEN> IN BUSAN",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-06",
-      "place": "오디토리움",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16897",
-      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL0V2eVRCalJXUWNvZlN3S2k=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
-    },
     {
       "id": "16933",
       "type": "이벤트·공연",
@@ -53,23 +13,13 @@
       "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExLzhPUlltTU1YekgxaUo3Nmk=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
     },
     {
-      "id": "16382",
-      "type": "이벤트·공연",
-      "title": "2026 부산브릿지마라톤",
-      "startDate": "2026-12-06",
-      "endDate": "2026-12-06",
-      "place": "제1전시장 3홀, 옥외전시장",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16382",
-      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL1NqaTgyaUlDQzMyeE5nNlI=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
-    },
-    {
       "id": "16387",
       "type": "전시회",
       "title": "2026 비더블류씨 웨딩박람회",
       "startDate": "2026-12-11",
       "endDate": "2026-12-13",
       "place": "제2전시장 5A홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16387",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16387",
       "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExL05ZM21od2x0Y284MnlJdmM=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
     },
     {
@@ -129,7 +79,7 @@
       "startDate": "2026-12-12",
       "endDate": "2026-12-13",
       "place": "제2회의장 321-322호",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16986",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16986",
       "imageUrl": null
     },
     {
@@ -139,7 +89,7 @@
       "startDate": "2026-12-14",
       "endDate": "2026-12-17",
       "place": "오디토리움",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16800",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16800",
       "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwL041eE9UaDhIUndJYXFpY3Q=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
     },
     {
@@ -149,7 +99,7 @@
       "startDate": "2026-12-15",
       "endDate": "2026-12-15",
       "place": "제2전시장 4(A-C)홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16844",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16844",
       "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzExLzJqaU9xOGFyNkc5b2lidno=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
     },
     {
@@ -159,7 +109,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-20",
       "place": "제2전시장 4(C~E)홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16481",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16481",
       "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwL3pIa0wyemtKcWNDanliMTU=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
     },
     {
@@ -169,7 +119,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-20",
       "place": "제2전시장 5A홀",
-      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16805",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16805",
       "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwL1Fpd09BUU8zR3BSZndkTjQ=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
     },
     {

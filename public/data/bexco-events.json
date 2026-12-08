@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:40:25.692Z",
+  "updatedAt": "2026-12-08T11:46:58.404Z",
   "sourceUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/list.do?mCode=MN214",
   "events": [
     {
@@ -151,6 +151,16 @@
       "place": "제2전시장 4(A-B)홀",
       "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16480",
       "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEwL1QySHI0anJqdjhsOXVOMjA=&w=440&fileRename=thumImgMiddle&fileExt=JPG"
+    },
+    {
+      "id": "16993",
+      "type": "이벤트·공연",
+      "title": "부산, 해양수도 원년 <2026 함께해 콘서트>",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
+      "place": "오디토리움",
+      "detailUrl": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16993",
+      "imageUrl": "https://www.bexco.co.kr/kor/ajx_json/UploadMgr/thumImg.do?fileName=L2F0dGFjaC9JTUFHRS9FdmVudFNjaGVkdWxlTWdyL3Bvc3RlclVwbG9hZC8yMDI2LzEyL3pBRE1KUVV3YWtkOEhQNGg=&w=440&fileRename=thumImgMiddle&fileExt=PNG"
     },
     {
       "id": "16388",

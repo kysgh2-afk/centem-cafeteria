@@ -4,7 +4,7 @@
   "title": "12월 7일 ~ 12월 11일",
   "menus": {},
   "sourceUrl": "https://www.bvic.kr/bvic/bbs/BBSCMML.do?_menuNo=36&bbs_id=NT_BBS_0500",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "menuImages": {
     "stx": "/data/weeks/assets/2026-12-07/stx.png",
     "manna": "/data/weeks/assets/2026-12-07/manna.jpg",
@@ -19,7 +19,7 @@
     "dawa": "https://blog.naver.com/dawafood-centum/221630046754",
     "manna": "https://blog.naver.com/jusik1606/224453325265",
     "dawa-qubi": "https://blog.naver.com/dawafood-qubi/221629132291",
-    "schmaus": "http://pf.kakao.com/_CiVis/115516134",
+    "schmaus": "http://pf.kakao.com/_CiVis/115530518",
     "jeongdam": "http://pf.kakao.com/_vKxgdn/112543209",
     "uncle-bapcha": "https://www.instagram.com/jnjskybiz/p/Db7C18WPqAe/"
   },
@@ -30,46 +30,46 @@
   "menuMeta": {
     "stx": {
       "fetchStatus": "success",
-      "fetchedAt": "2026-12-08T11:46:34.908Z",
-      "lastAttemptAt": "2026-12-08T11:46:34.908Z",
+      "fetchedAt": "2026-12-09T12:33:34.431Z",
+      "lastAttemptAt": "2026-12-09T12:33:34.431Z",
       "periodStart": "2026-12-07",
       "periodEnd": "2026-12-11"
     },
     "partibox": {
       "fetchStatus": "success",
-      "fetchedAt": "2026-12-08T11:46:34.908Z",
-      "lastAttemptAt": "2026-12-08T11:46:34.908Z"
+      "fetchedAt": "2026-12-09T12:33:34.431Z",
+      "lastAttemptAt": "2026-12-09T12:33:34.431Z"
     },
     "dawa": {
       "fetchStatus": "success",
-      "fetchedAt": "2026-12-08T11:46:34.908Z",
-      "lastAttemptAt": "2026-12-08T11:46:34.908Z"
+      "fetchedAt": "2026-12-09T12:33:34.431Z",
+      "lastAttemptAt": "2026-12-09T12:33:34.431Z"
     },
     "manna": {
       "fetchStatus": "success",
-      "fetchedAt": "2026-12-08T11:46:34.908Z",
-      "lastAttemptAt": "2026-12-08T11:46:34.908Z"
+      "fetchedAt": "2026-12-09T12:33:34.431Z",
+      "lastAttemptAt": "2026-12-09T12:33:34.431Z"
     },
     "dawa-qubi": {
       "fetchStatus": "success",
-      "fetchedAt": "2026-12-08T11:46:34.908Z",
-      "lastAttemptAt": "2026-12-08T11:46:34.908Z"
+      "fetchedAt": "2026-12-09T12:33:34.431Z",
+      "lastAttemptAt": "2026-12-09T12:33:34.431Z"
     },
     "schmaus": {
       "fetchStatus": "success",
-      "fetchedAt": "2026-12-08T11:46:34.908Z",
-      "lastAttemptAt": "2026-12-08T11:46:34.908Z"
+      "fetchedAt": "2026-12-09T12:33:34.431Z",
+      "lastAttemptAt": "2026-12-09T12:33:34.431Z"
     },
     "uncle-bapcha": {
-      "fetchStatus": "failed",
-      "fetchedAt": "2026-12-07T09:39:59.815Z",
-      "lastAttemptAt": "2026-12-08T11:46:34.908Z",
+      "fetchStatus": "success",
+      "fetchedAt": "2026-12-09T12:33:34.431Z",
+      "lastAttemptAt": "2026-12-09T12:33:34.431Z",
       "isFallback": true
     },
     "jeongdam": {
       "fetchStatus": "success",
-      "fetchedAt": "2026-12-08T11:46:34.908Z",
-      "lastAttemptAt": "2026-12-08T11:46:34.908Z"
+      "fetchedAt": "2026-12-09T12:33:34.431Z",
+      "lastAttemptAt": "2026-12-09T12:33:34.431Z"
     }
   }
 }

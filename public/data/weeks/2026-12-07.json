@@ -12,7 +12,7 @@
     "partibox": "/data/weeks/assets/2026-12-07/partibox.jpg",
     "schmaus": "/data/weeks/assets/2026-12-07/schmaus.jpg",
     "jeongdam": "/data/weeks/assets/2026-12-07/jeongdam.jpg",
-    "uncle-bapcha": "/data/weeks/assets/2026-12-07/uncle-bapcha.jpg"
+    "uncle-bapcha": "/data/weeks/assets/2026-12-07/uncle-bapcha.webp"
   },
   "menuSourceUrls": {
     "haeundae-bapsang": "https://pcmap.place.naver.com/restaurant/3340010367/feed",
@@ -21,9 +21,9 @@
     "dawa": "https://blog.naver.com/dawafood-centum/221630046754",
     "manna": "https://blog.naver.com/jusik1606/224453325265",
     "dawa-qubi": "https://blog.naver.com/dawafood-qubi/221629132291",
-    "schmaus": "http://pf.kakao.com/_CiVis/115544194",
-    "jeongdam": "http://pf.kakao.com/_vKxgdn/112543209",
-    "uncle-bapcha": "https://www.instagram.com/jnjskybiz/p/Db7C18WPqAe/"
+    "schmaus": "https://pf.kakao.com/_CiVis/115544194",
+    "jeongdam": "https://www.instagram.com/jeongdam_241226/p/DgwBn-ZBh1v/",
+    "uncle-bapcha": "https://www.instagram.com/jnjskybiz/p/Dgv9pXfT1u7/"
   },
   "menuBoardHtml": {
     "dawa": "<table class=\"menu-board-table\"><tbody><tr><td>12월 7일 (월)</td><td>12월 8일(화)</td><td>12월 9일 (수)</td><td>12월 10일 (목)</td><td>12월 11일 (금)</td></tr><tr><td>백미밥</td><td>백미밥</td><td>백미밥</td><td>백미밥</td><td>백미밥</td></tr><tr><td>시 락 국</td><td>순두부찌개</td><td>계란떡국</td><td>감자된장국</td><td>팽이유부장국</td></tr><tr><td>팽이버섯돈불고기</td><td>고구마떡닭갈비</td><td>파닭치킨</td><td>김치돈불고기</td><td>그릴떡갈비</td></tr><tr><td>매콤볶음우동</td><td>비빔쫄면</td><td>덮밥용짜장</td><td>한식잡채</td><td>무말랭떡볶이</td></tr><tr><td>줄줄이비엔나야채볶음</td><td>크래미브로콜리</td><td>고추장어채조림</td><td>계 란 찜</td><td>감자채볶음</td></tr><tr><td>상추 / 쌈장</td><td>양배추 / 다시마쌈</td><td>아삭고추무침</td><td>양념깻잎지</td><td>건파래자반</td></tr><tr><td>나물</td><td>나물</td><td>나물</td><td>나물</td><td>나물</td></tr><tr><td>김장김치</td><td>김장김치</td><td>김장김치</td><td>김장김치</td><td>김장김치</td></tr><tr><td>야채샐러드</td><td>야채샐러드</td><td>야채샐러드</td><td>야채샐러드</td><td>야채샐러드</td></tr><tr><td>탄산음료</td><td>탄산음료</td><td>탄산음료</td><td>탄산음료</td><td>탄산음료</td></tr></tbody></table>",
@@ -64,20 +64,27 @@
       "lastAttemptAt": "2026-12-10T04:19:02.813Z"
     },
     "schmaus": {
+      "sourcePublishedAt": "2026-12-10T01:32:10.000Z",
+      "isFallback": false,
       "fetchStatus": "success",
-      "fetchedAt": "2026-12-10T04:19:02.813Z",
-      "lastAttemptAt": "2026-12-10T04:19:02.813Z"
+      "fetchedAt": "2026-12-10T09:13:40.421Z",
+      "lastAttemptAt": "2026-12-10T09:13:40.421Z"
     },
     "uncle-bapcha": {
+      "sourcePublishedAt": "2026-12-10T01:22:19.000Z",
+      "isFallback": false,
+      "periodStart": "2026-12-10",
+      "periodEnd": "2026-12-10",
       "fetchStatus": "success",
-      "fetchedAt": "2026-12-10T04:19:02.813Z",
-      "lastAttemptAt": "2026-12-10T04:19:02.813Z",
-      "isFallback": true
+      "fetchedAt": "2026-12-10T09:13:40.743Z",
+      "lastAttemptAt": "2026-12-10T09:13:40.743Z"
     },
     "jeongdam": {
-      "fetchStatus": "failed",
-      "fetchedAt": "2026-12-09T12:33:34.431Z",
-      "lastAttemptAt": "2026-12-10T04:19:02.813Z"
+      "sourcePublishedAt": "2026-12-10T01:57:57.000Z",
+      "isFallback": false,
+      "fetchStatus": "success",
+      "fetchedAt": "2026-12-10T09:13:41.231Z",
+      "lastAttemptAt": "2026-12-10T09:13:41.231Z"
     }
   }
 }

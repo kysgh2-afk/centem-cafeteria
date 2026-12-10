@@ -3,8 +3,8 @@
  * 센텀시티 구내식당 식단표 자동 업데이트
  * - BVIC 게시판: 영상산업센터 / 네이버 플레이스 소식: 해운대밥상 센텀점
  * - 네이버 블로그: 다와푸드 큐비e센텀점
- * - 카카오채널: 슈마우스, 정담식당
- * - 인스타그램: 삼촌밥차런치펍
+ * - 카카오채널: 슈마우스
+ * - 공개 인스타그램 임베드: 삼촌밥차런치펍, 정담식당(카카오채널 연결 계정)
  */
 
 import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'
@@ -14,6 +14,7 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { selectCurrentBvicPost, todayInKst, weekFromBvicPost } from './bvic-selection.mjs'
 import { NAVER_PLACE_FEED_URL, parseNaverPlaceMenu } from './naver-place-menu.mjs'
+import { selectSocialMenu, kakaoPosts, instagramPosts, parseInstagramEmbed } from './social-menu-selection.mjs'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const ROOT = join(__dirname, '..')
@@ -47,11 +48,12 @@ const NAVER_BLOG = {
 const KAKAO_CHANNELS = {
   partibox: '_DCpLK',
   schmaus: '_CiVis',
-  jeongdam: '_vKxgdn',
 }
 
 const INSTAGRAM_PROFILES = {
-  'uncle-bapcha': { username: 'jnjskybiz', fallbackShortcode: 'Db7C18WPqAe' },
+  'uncle-bapcha': { username: 'jnjskybiz' },
+  // Official account linked by the restaurant's Kakao channel. The menu button stays on Kakao.
+  jeongdam: { username: 'jeongdam_241226' },
 }
 
 const USER_AGENT = 'Mozilla/5.0 (compatible; CentumCafeteriaBot/1.0)'
@@ -179,14 +181,6 @@ function extractNaverImages(html) {
   return [...new Set(urls)][0] ?? null
 }
 
-function pickKakaoImage(post) {
-  const media = post?.media ?? []
-  if (media.length === 0) return null
-
-  const first = media[0]
-  return first?.xlarge_url ?? first?.url ?? null
-}
-
 async function fetchWithRetry(url, headers) {
   let lastError
   for (let attempt = 1; attempt <= 3; attempt += 1) {
@@ -199,10 +193,11 @@ async function fetchWithRetry(url, headers) {
       return response
     } catch (error) {
       lastError = error
+      if (/HTTP (403|429)/.test(error.message)) break
       if (attempt < 3) await new Promise((resolve) => setTimeout(resolve, attempt * 1_000))
     }
   }
-  throw new Error(`Fetch failed after 3 attempts: ${url} (${lastError?.message ?? 'unknown error'})`)
+  throw new Error(`Fetch failed: ${url} (${lastError?.message ?? 'unknown error'})`)
 }
 
 async function fetchText(url) {
@@ -421,70 +416,31 @@ async function fetchNaverBlogMenu(id, config) {
 }
 
 async function fetchKakaoChannelMenu(id, profileId) {
+  const posts = []
   try {
     const profile = await fetchJson(`https://pf.kakao.com/rocket-web/web/v2/profiles/${profileId}`)
     const postCard = profile.cards?.find((card) => card.type === 'post' && card.posts?.length)
-    const latestPost = postCard?.posts?.[0]
-
-    if (latestPost) {
-      const imageUrl = pickKakaoImage(latestPost)
-      if (imageUrl) {
-        return { imageUrl, sourceUrl: latestPost.permalink ?? `https://pf.kakao.com/${profileId}` }
-      }
-    }
+    posts.push(...(postCard?.posts ?? []))
   } catch (error) {
     console.warn(`[${id}] 카카오 v2 프로필 조회 실패: ${error.message}`)
   }
 
-  const postsData = await fetchJson(`https://pf.kakao.com/rocket-web/web/profiles/${profileId}/posts?size=5`)
-  const latestPost = postsData.posts?.[0] ?? postsData.items?.[0]
-  const imageUrl = pickKakaoImage(latestPost)
-
-  return {
-    imageUrl,
-    sourceUrl: latestPost?.permalink ?? `https://pf.kakao.com/${profileId}`,
+  try {
+    const postsData = await fetchJson(`https://pf.kakao.com/rocket-web/web/profiles/${profileId}/posts?size=10`)
+    posts.push(...(postsData.posts ?? postsData.items ?? []))
+  } catch (error) {
+    if (!posts.length) throw error
   }
+  const result = selectSocialMenu(kakaoPosts(posts, profileId), todayInKst())
+  if (!result) throw new Error('최근 메뉴 이미지가 있는 게시물을 찾지 못했습니다.')
+  return result
 }
 
-async function fetchInstagramMenu(id, { username, fallbackShortcode }) {
-  const sourceUrl = `https://www.instagram.com/${username}/`
-  const profileResponse = await fetchWithRetry(sourceUrl, {
-    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/127.0.0.0 Safari/537.36',
-    Accept: 'text/html',
-    'Accept-Language': 'ko-KR,ko;q=0.9,en;q=0.8',
-  })
-  const profileHtml = await profileResponse.text()
-  const csrfToken = profileHtml.match(/"csrf_token":"([^"]+)"/)?.[1] ?? ''
-  const cookie = cookieHeader(profileResponse)
-  try {
-    const response = await fetchWithRetry(
-      `https://www.instagram.com/api/v1/users/web_profile_info/?username=${encodeURIComponent(username)}`,
-      {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/127.0.0.0 Safari/537.36',
-        Accept: 'application/json',
-        'Accept-Language': 'ko-KR,ko;q=0.9,en;q=0.8',
-        'X-IG-App-ID': '936619743392459',
-        'X-CSRFToken': csrfToken,
-        Cookie: cookie,
-        Referer: sourceUrl,
-      },
-    )
-    const payload = await response.json()
-    const post = payload?.data?.user?.edge_owner_to_timeline_media?.edges?.[0]?.node
-    const imageUrl = post?.display_url ?? post?.thumbnail_src
-    const shortcode = post?.shortcode
-    if (imageUrl && shortcode) {
-      return { imageUrl, sourceUrl: `https://www.instagram.com/${username}/p/${shortcode}/` }
-    }
-  } catch (error) {
-    console.warn(`[${id}] 인스타그램 프로필 API 제한: ${error.message}`)
-  }
-
-  const postUrl = `https://www.instagram.com/${username}/p/${fallbackShortcode}/`
-  const postHtml = await fetchText(postUrl)
-  const imageUrl = decodeHtml(postHtml.match(/<meta property="og:image" content="([^"]+)"/)?.[1] ?? '')
-  if (!imageUrl) throw new Error('인스타그램 최신 게시물 이미지를 찾지 못했습니다.')
-  return { imageUrl, sourceUrl: postUrl, isFallback: true }
+async function fetchInstagramMenu(id, { username }) {
+  const html = await fetchText(`https://www.instagram.com/${username}/embed/`)
+  const result = selectSocialMenu(instagramPosts(parseInstagramEmbed(html), username), todayInKst())
+  if (result) return result
+  throw new Error('공개 인스타그램 게시물 접근 제한: 마지막 확인 자료를 유지합니다. 오래된 고정 게시물로 대체하지 않습니다.')
 }
 
 async function fetchAllMenus() {
@@ -564,7 +520,7 @@ async function fetchAllMenus() {
       const result = await fetchKakaoChannelMenu(id, profileId)
       if (result.imageUrl) menuImages[id] = result.imageUrl
       if (result.imageUrl) menuSourceUrls[id] = result.sourceUrl
-      markCollected(id, result.imageUrl)
+      markCollected(id, result.imageUrl, { sourcePublishedAt: result.sourcePublishedAt, isFallback: false, periodStart: result.periodStart, periodEnd: result.periodEnd })
       console.log(`[${id}] ${result.imageUrl ? '이미지 추출' : '이미지 없음'}`)
     } catch (error) {
       console.warn(`[${id}] 수집 실패: ${error.message}`)
@@ -577,7 +533,7 @@ async function fetchAllMenus() {
       const result = await fetchInstagramMenu(id, profile)
       menuImages[id] = result.imageUrl
       menuSourceUrls[id] = result.sourceUrl
-      markCollected(id, result.imageUrl, { isFallback: Boolean(result.isFallback) })
+      markCollected(id, result.imageUrl, { sourcePublishedAt: result.sourcePublishedAt, isFallback: false, periodStart: result.periodStart, periodEnd: result.periodEnd })
       console.log(`[${id}] 인스타그램 최신 이미지 추출`)
     } catch (error) {
       console.warn(`[${id}] 인스타그램 수집 실패: ${error.message}`)
@@ -668,7 +624,28 @@ async function main() {
   console.log('센텀시티 구내식당 식단표 업데이트 시작...')
   await mkdir(DATA_DIR, { recursive: true })
 
-  const weekInfo = await fetchAllMenus()
+  let weekInfo
+  if (process.argv.includes('--social-only')) {
+    const index = JSON.parse(await readFile(join(DATA_DIR, 'index.json'), 'utf8'))
+    const current = JSON.parse(await readFile(join(DATA_DIR, `${index.currentWeekId}.json`), 'utf8'))
+    weekInfo = { ...current, id: index.currentWeekId, menuImages: {}, menuSourceUrls: {}, menuBoardHtml: {}, menuMeta: {}, updatedAt: todayInKst() }
+    for (const id of ['schmaus', 'uncle-bapcha', 'jeongdam']) {
+      const attemptedAt = new Date().toISOString()
+      try {
+        const result = id === 'schmaus' ? await fetchKakaoChannelMenu(id, KAKAO_CHANNELS[id]) : await fetchInstagramMenu(id, INSTAGRAM_PROFILES[id])
+        weekInfo.menuImages[id] = result.imageUrl
+        weekInfo.menuSourceUrls[id] = result.sourceUrl
+        const { imageUrl, sourceUrl, ...meta } = result
+        weekInfo.menuMeta[id] = { ...meta, fetchStatus: 'success', fetchedAt: attemptedAt, lastAttemptAt: attemptedAt }
+        console.log(`[${id}] ${result.sourceUrl} (published: ${result.sourcePublishedAt})`)
+      } catch (error) {
+        weekInfo.menuMeta[id] = { fetchStatus: 'failed', lastAttemptAt: attemptedAt }
+        console.warn(`[${id}] ${error.message}`)
+      }
+    }
+  } else {
+    weekInfo = await fetchAllMenus()
+  }
   const requestedImages = weekInfo.menuImages
   weekInfo.menuImages = await cacheMenuImages(weekInfo.id, requestedImages)
   for (const id of Object.keys(requestedImages)) {

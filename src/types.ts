@@ -59,6 +59,7 @@ export interface WeekMenu {
   menuMeta?: Partial<Record<CafeteriaId, {
     fetchedAt?: string
     lastAttemptAt?: string
+    sourcePublishedAt?: string
     fetchStatus: 'success' | 'failed'
     periodStart?: string
     periodEnd?: string

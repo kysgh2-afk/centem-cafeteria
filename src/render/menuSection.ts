@@ -177,7 +177,7 @@ export function renderMenuCards(data: AppData, filters: MenuFilters, favorites: 
       ${cafeterias
         .map((c) => {
           const storedImageUrl = images[c.id]
-          const sourceUrl = sourceUrls[c.id]
+          const sourceUrl = c.menuLinkMode === 'channel' ? c.menuLink ?? sourceUrls[c.id] : sourceUrls[c.id]
           const menuBoardHtml = menuBoards[c.id]
           const menuLink = sourceUrl ?? c.menuLink
           const meta = data.week.menuMeta?.[c.id]

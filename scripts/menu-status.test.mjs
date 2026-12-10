@@ -36,3 +36,11 @@ test('같은 이미지 파일명이라도 수집 시각으로 캐시를 갱신�
   }, { maxPrice: null, favoritesOnly: false }, new Set())
   assert.match(html, /menu\.png\?updated=2026-12-10T04%3A00%3A00\.000Z/)
 })
+
+test('채널 주소 고정 설정은 수집된 개별 게시물 링크보다 우선한다', () => {
+  for (const [id, url] of [['jeongdam', 'https://pf.kakao.com/_vKxgdn'], ['schmaus', 'https://pf.kakao.com/_CiVis'], ['uncle-bapcha', 'https://www.instagram.com/jnjskybiz/']]) {
+    const html = renderMenuCards({ cafeterias: [{ id, name: id, building: '센텀', floor: 'B1', prices: { lunch: 7500 }, color: '#333', mapQuery: id, menuLink: url, menuLinkMode: 'channel' }], week: { updatedAt: '2026-12-10', menuSourceUrls: { [id]: 'https://example.com/old-post' } } }, { maxPrice: null, favoritesOnly: false }, new Set())
+    assert.ok(html.includes(`href="${url}"`))
+    assert.ok(!html.includes('https://example.com/old-post'))
+  }
+})

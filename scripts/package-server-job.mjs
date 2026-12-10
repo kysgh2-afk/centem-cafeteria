@@ -11,7 +11,7 @@ await build({
   build: { ssr: 'src/render/staticHome.ts', target: 'es2022', outDir, emptyOutDir: false,
     rollupOptions: { output: { entryFileNames: 'render-home.mjs' } } },
 })
-for (const file of ['fetch-menus.mjs', 'bvic-selection.mjs', 'naver-place-menu.mjs', 'fetch-bexco-events.mjs', 'server-menu-update.mjs']) {
+for (const file of ['fetch-menus.mjs', 'bvic-selection.mjs', 'naver-place-menu.mjs', 'social-menu-selection.mjs', 'fetch-bexco-events.mjs', 'server-menu-update.mjs']) {
   await copyFile(resolve(root, 'scripts', file), resolve(outDir, file))
 }
 console.log('Packaged CLI-only server menu job (no credentials or HTTP execution endpoint).')

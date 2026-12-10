@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * 센텀시티 구내식당 식단표 자동 업데이트
- * - 생기방랑 RSS: STX, 파티박스, 다와푸드 센텀점, 만나
+ * - BVIC 게시판: 영상산업센터 / 네이버 플레이스 소식: 해운대밥상 센텀점
  * - 네이버 블로그: 다와푸드 큐비e센텀점
  * - 카카오채널: 슈마우스, 정담식당
  * - 인스타그램: 삼촌밥차런치펍
@@ -13,6 +13,7 @@ import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { selectCurrentBvicPost, todayInKst, weekFromBvicPost } from './bvic-selection.mjs'
+import { NAVER_PLACE_FEED_URL, parseNaverPlaceMenu } from './naver-place-menu.mjs'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const ROOT = join(__dirname, '..')
@@ -21,7 +22,7 @@ const IMAGE_DIR = join(DATA_DIR, 'assets')
 
 const PORTLOCKROY_RSS = 'https://portlockroy.me/rss'
 const PORTLOCKROY_KEYWORD = '센텀시티 구내식당 식단표'
-const PORTLOCKROY_IDS = ['stx', 'partibox', 'dawa', 'manna']
+const PORTLOCKROY_IDS = ['stx', 'partibox', 'dawa']
 
 const BVIC_BOARD_URL = 'https://www.bvic.kr/bvic/bbs/BBSCMML.do?_menuNo=36&bbs_id=NT_BBS_0500'
 const BVIC_LIST_URL = 'https://www.bvic.kr/bvic/bbs/BBSCMML.json'
@@ -29,12 +30,6 @@ const BVIC_VIEW_URL = 'https://www.bvic.kr/bvic/bbs/BBSCMMV.do?_menuNo=36&bbs_id
 const BVIC_FILE_URL = 'https://www.bvic.kr/bvic/bbs/BBSCMMFileDown.do'
 
 const NAVER_BLOG = {
-  manna: {
-    rssUrl: 'https://rss.blog.naver.com/jusik1606.xml',
-    blogId: 'jusik1606',
-    titleKeyword: '식단표',
-    sourceUrl: 'https://blog.naver.com/jusik1606',
-  },
   dawa: {
     rssUrl: 'https://rss.blog.naver.com/dawafood-centum.xml',
     blogId: 'dawafood-centum',
@@ -494,7 +489,7 @@ async function fetchInstagramMenu(id, { username, fallbackShortcode }) {
 
 async function fetchAllMenus() {
   const attemptedAt = new Date().toISOString()
-  const menuMeta = Object.fromEntries(['stx', 'partibox', 'dawa', 'manna', 'dawa-qubi', 'schmaus', 'uncle-bapcha', 'jeongdam'].map(id => [id, { fetchStatus: 'failed', lastAttemptAt: attemptedAt }]))
+  const menuMeta = Object.fromEntries(['stx', 'partibox', 'dawa', 'haeundae-bapsang', 'dawa-qubi', 'schmaus', 'uncle-bapcha', 'jeongdam'].map(id => [id, { fetchStatus: 'failed', lastAttemptAt: attemptedAt }]))
   const markCollected = (id, available, extra = {}) => {
     if (available) menuMeta[id] = { fetchStatus: 'success', fetchedAt: attemptedAt, lastAttemptAt: attemptedAt, ...extra }
   }
@@ -521,6 +516,21 @@ async function fetchAllMenus() {
   const menuImages = { ...(portlockroyWeek?.menuImages ?? {}) }
   const menuSourceUrls = {}
   const menuBoardHtml = {}
+
+  // Read the public feed once; respect 429/access restrictions without bypassing them.
+  try {
+    const response = await fetch(NAVER_PLACE_FEED_URL, { headers: { 'User-Agent': USER_AGENT, Accept: 'text/html' }, signal: AbortSignal.timeout(15000) })
+    if (!response.ok) throw new Error(`Naver Place HTTP ${response.status}`)
+    const menu = parseNaverPlaceMenu(await response.text())
+    if (!menu) throw new Error('No public menu notification found in Naver Place feed')
+    if (menu.imageUrl) menuImages['haeundae-bapsang'] = menu.imageUrl
+    menuBoardHtml['haeundae-bapsang'] = menu.menuBoardHtml
+    menuSourceUrls['haeundae-bapsang'] = NAVER_PLACE_FEED_URL
+    markCollected('haeundae-bapsang', true)
+    console.log('[haeundae-bapsang] 네이버 소식 알림 식단 수집')
+  } catch (error) {
+    console.warn(`[haeundae-bapsang] 수집 실패, 기존 자료 유지: ${error.message}`)
+  }
 
   for (const id of PORTLOCKROY_IDS) {
     menuSourceUrls[id] = portlockroyWeek?.sourceUrl ?? week.sourceUrl

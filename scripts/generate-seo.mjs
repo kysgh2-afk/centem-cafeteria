@@ -20,6 +20,7 @@ function readSiteUrl() {
 const siteUrl = readSiteUrl()
 // Build time is not the content revision date. Omit dates we cannot verify.
 const contentLastmods = Object.fromEntries(['menu-policy', 'partibox', 'stx', 'schmaus', 'jeongdam'].map(page => [`/${page}.html`, '2026-10-01']))
+for (const page of ['about', 'cafeteria-guide', 'first-visit', 'menu-policy']) contentLastmods[`/${page}.html`] = '2026-12-10'
 try {
   const index = JSON.parse(readFileSync(resolve(root, 'public/data/weeks/index.json'), 'utf8'))
   const week = JSON.parse(readFileSync(resolve(root, `public/data/weeks/${index.currentWeekId}.json`), 'utf8'))

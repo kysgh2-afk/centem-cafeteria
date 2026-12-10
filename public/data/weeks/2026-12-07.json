@@ -6,6 +6,7 @@
   "sourceUrl": "https://www.bvic.kr/bvic/bbs/BBSCMML.do?_menuNo=36&bbs_id=NT_BBS_0500",
   "updatedAt": "2026-12-09",
   "menuImages": {
+    "haeundae-bapsang": "/data/weeks/assets/2026-12-07/haeundae-bapsang.jpg",
     "stx": "/data/weeks/assets/2026-12-07/stx.png",
     "manna": "/data/weeks/assets/2026-12-07/manna.jpg",
     "partibox": "/data/weeks/assets/2026-12-07/partibox.jpg",
@@ -14,6 +15,7 @@
     "uncle-bapcha": "/data/weeks/assets/2026-12-07/uncle-bapcha.jpg"
   },
   "menuSourceUrls": {
+    "haeundae-bapsang": "https://pcmap.place.naver.com/restaurant/3340010367/feed",
     "stx": "https://www.bvic.kr/bvic/bbs/BBSCMML.do?_menuNo=36&bbs_id=NT_BBS_0500",
     "partibox": "http://pf.kakao.com/_DCpLK/115485360",
     "dawa": "https://blog.naver.com/dawafood-centum/221630046754",
@@ -28,6 +30,13 @@
     "dawa-qubi": "<table class=\"menu-board-table\"><tbody><tr><td>12월 7일 (월)</td><td>12월 8일 (화)</td><td>12월 9일 (수)</td><td>12월 10일 (목)</td><td>12월 11일 (금)</td></tr><tr><td>흑미밥 / 백미밥</td><td>흑미밥 / 백미밥</td><td>백미밥</td><td>흑미밥 / 백미밥</td><td>흑미밥 / 백미밥</td></tr><tr><td>얼큰소고기무우국</td><td>들깨무우국</td><td>팽이유부장국</td><td>소고기미역국</td><td>소고기계란떡국</td></tr><tr><td>마늘쫑돈불고기</td><td>묵은지찜닭</td><td>그릴떡갈비</td><td>콩나물돈불고기</td><td>파닭치킨</td></tr><tr><td>고구마고로케 / 케찹</td><td>데리타코야끼</td><td>햄계란야채볶음밥</td><td>야채계란찜</td><td>감자강된장</td></tr><tr><td>한식잡채</td><td>해물야끼우동</td><td>자장면</td><td>비빔쫄면</td><td>김치말이비빔국수</td></tr><tr><td>우엉채조림</td><td>흑임자실곤약무침</td><td>새송이버섯볶음</td><td>어묵야채볶음</td><td>양념깻잎지</td></tr><tr><td>상추 / 쌈장</td><td>모듬콩조림</td><td>단무지무침</td><td>양배추 / 다시마쌈</td><td>고추지</td></tr><tr><td>나물</td><td>나물</td><td>나물</td><td>나물</td><td>나물</td></tr><tr><td>김치</td><td>김치</td><td>김치</td><td>김치</td><td>김치</td></tr><tr><td>야채샐러드</td><td>야채샐러드</td><td>야채샐러드</td><td>야채샐러드</td><td>야채샐러드</td></tr><tr><td>탄산음료</td><td>탄산음료</td><td>탄산음료</td><td>탄산음료</td><td>탄산음료</td></tr></tbody></table>"
   },
   "menuMeta": {
+    "haeundae-bapsang": {
+      "fetchStatus": "success",
+      "fetchedAt": "2026-12-10T04:00:00.000Z",
+      "lastAttemptAt": "2026-12-10T04:00:00.000Z",
+      "periodStart": "2026-12-10",
+      "periodEnd": "2026-12-10"
+    },
     "stx": {
       "fetchStatus": "success",
       "fetchedAt": "2026-12-09T12:33:34.431Z",

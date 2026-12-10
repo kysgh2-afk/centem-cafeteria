@@ -3,6 +3,7 @@ export type CafeteriaId =
   | 'partibox'
   | 'dawa'
   | 'manna'
+  | 'haeundae-bapsang'
   | 'dawa-qubi'
   | 'schmaus'
   | 'uncle-bapcha'

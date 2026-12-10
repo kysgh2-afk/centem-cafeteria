@@ -64,24 +64,23 @@
       "color": "#16a34a"
     },
     {
-      "id": "manna",
-      "name": "만나한식뷔페",
-      "shortName": "만나",
+      "id": "haeundae-bapsang",
+      "name": "해운대밥상 센텀점",
+      "shortName": "해운대밥상 센텀점",
       "building": "벽산이센텀클래스원",
-      "address": "부산 해운대구 센텀중앙로 78",
+      "address": "부산 해운대구 센텀동로 99",
       "landmark": "벽산e센텀클래스원",
       "floor": "지하 1층",
-      "prices": { "lunch": 7000, "dinner": 7000 },
+      "prices": { "lunch": 7500 },
       "hours": {
-        "lunch": "11:00 – 14:00",
-        "dinner": "17:00 – 19:00",
-        "breakTime": "14:00 – 17:00 휴식"
+        "lunch": "10:30 – 13:30"
       },
-      "tips": ["가성비 좋고 반찬 가짓수가 많음"],
-      "perks": ["한식 뷔페", "저녁 운영"],
-      "menuLink": "https://blog.naver.com/jusik1606",
-      "mapQuery": "벽산e센텀클래스원",
-      "mapUrl": "https://place.map.kakao.com/7902379",
+      "notes": "기존 만나한식뷔페 자리에 새로 운영하는 식당입니다. 평일 운영, 주말·공휴일 휴무.",
+      "tips": ["당일 메뉴는 네이버 플레이스 소식의 알림 게시물을 확인하세요."],
+      "perks": ["한식 뷔페", "비빔밥", "컵라면"],
+      "menuLink": "https://pcmap.place.naver.com/restaurant/3340010367/feed",
+      "mapQuery": "해운대밥상 센텀점",
+      "mapUrl": "https://map.naver.com/p/entry/place/3340010367",
       "color": "#9333ea"
     },
     {

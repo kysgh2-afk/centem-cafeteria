@@ -5,6 +5,7 @@ import { createServer } from 'vite'
 const server = await createServer({ configFile: false, server: { middlewareMode: true }, appType: 'custom' })
 after(() => server.close())
 const { periodLabel, kstToday, renderMenuStatus } = await server.ssrLoadModule('/src/render/menuStatus.ts')
+const { renderMenuCards } = await server.ssrLoadModule('/src/render/menuSection.ts')
 
 test('한국 시간과 적용 기간 경계로 현재·예정·지난 자료를 구분한다', () => {
   assert.equal(kstToday(new Date('2026-09-30T15:01:00Z')), '2026-10-01')
@@ -26,4 +27,12 @@ test('수집 실패와 이전 게시물 대체 상태가 이용자에게 드러�
   assert.match(renderMenuStatus({ menuMeta: { stx: { fetchStatus: 'failed' } } }, 'stx', true), /최근 수집 실패/)
   assert.match(renderMenuStatus({ menuMeta: { 'uncle-bapcha': { fetchStatus: 'success', isFallback: true } } }, 'uncle-bapcha', true), /이전 게시물 대체 자료/)
   assert.match(renderMenuStatus({}, 'stx', false), /식단 자료 없음/)
+})
+
+test('같은 이미지 파일명이라도 수집 시각으로 캐시를 갱신한다', () => {
+  const html = renderMenuCards({
+    cafeterias: [{ id: 'haeundae-bapsang', name: '해운대밥상 센텀점', building: '벽산', floor: 'B1', prices: { lunch: 7500 }, color: '#9333ea', mapQuery: '해운대밥상' }],
+    week: { title: '이번 주', updatedAt: '2026-12-10', menuImages: { 'haeundae-bapsang': '/data/weeks/assets/menu.png' }, menuMeta: { 'haeundae-bapsang': { fetchStatus: 'success', fetchedAt: '2026-12-10T04:00:00.000Z' } } },
+  }, { maxPrice: null, favoritesOnly: false }, new Set())
+  assert.match(html, /menu\.png\?updated=2026-12-10T04%3A00%3A00\.000Z/)
 })

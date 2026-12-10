@@ -1,0 +1,46 @@
+name: Install server menu schedule
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: install-server-menu-schedule
+  cancel-in-progress: false
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install SSH client helper
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get -o Acquire::Retries=3 install -y -qq sshpass
+      - name: Verify collection and install daily server cron
+        env:
+          SSH_HOST: ${{ secrets.CW_SFTP_HOST }}
+          SSH_USER: ${{ secrets.CW_SFTP_USER }}
+          SSHPASS: ${{ secrets.CW_SFTP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          SSH_HOST="${SSH_HOST#sftp://}"
+          SSH_HOST="${SSH_HOST#ftp://}"
+          SSH_HOST="${SSH_HOST%%/*}"
+          SSH_HOST="${SSH_HOST%:22}"
+          test "$SSH_HOST" = '158.247.205.217'
+          test -n "$SSHPASS"
+          [[ "$SSH_USER" =~ ^[a-zA-Z0-9_.-]+$ ]]
+          # Reuse this app's existing deployment credentials; pin the previously trusted server key.
+          # The installer is sent over SSH stdin, not published as an HTTP execution endpoint.
+          timeout 900 sshpass -e ssh \
+            -o StrictHostKeyChecking=yes \
+            -o UserKnownHostsFile="$GITHUB_WORKSPACE/.github/cloudways_known_hosts" \
+            -o HostKeyAlgorithms=ssh-ed25519 \
+            -o ConnectTimeout=20 -o ServerAliveInterval=15 -p 22 \
+            "$SSH_USER@$SSH_HOST" \
+            '/usr/bin/node --input-type=module - --install /home/1595464.cloudwaysapps.com/fxfpqzsvmv/public_html' \
+            < scripts/install-server-cron.mjs

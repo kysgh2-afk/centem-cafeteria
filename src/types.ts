@@ -37,6 +37,7 @@ export interface Cafeteria {
   tips?: string[]
   perks?: string[]
   menuLink?: string
+  menuLinkMode?: 'channel' | 'post'
   mapQuery: string
   mapUrl?: string
   guidePage?: string

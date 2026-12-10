@@ -33,25 +33,25 @@
   "menuMeta": {
     "haeundae-bapsang": {
       "fetchStatus": "success",
-      "fetchedAt": "2026-12-10T04:03:25.066Z",
-      "lastAttemptAt": "2026-12-10T04:03:25.066Z"
+      "fetchedAt": "2026-12-10T04:08:10.763Z",
+      "lastAttemptAt": "2026-12-10T04:08:10.763Z"
     },
     "stx": {
       "fetchStatus": "success",
-      "fetchedAt": "2026-12-10T04:03:25.066Z",
-      "lastAttemptAt": "2026-12-10T04:03:25.066Z",
+      "fetchedAt": "2026-12-10T04:08:10.763Z",
+      "lastAttemptAt": "2026-12-10T04:08:10.763Z",
       "periodStart": "2026-12-07",
       "periodEnd": "2026-12-11"
     },
     "partibox": {
       "fetchStatus": "success",
-      "fetchedAt": "2026-12-10T04:03:25.066Z",
-      "lastAttemptAt": "2026-12-10T04:03:25.066Z"
+      "fetchedAt": "2026-12-10T04:08:10.763Z",
+      "lastAttemptAt": "2026-12-10T04:08:10.763Z"
     },
     "dawa": {
       "fetchStatus": "success",
-      "fetchedAt": "2026-12-10T04:03:25.066Z",
-      "lastAttemptAt": "2026-12-10T04:03:25.066Z"
+      "fetchedAt": "2026-12-10T04:08:10.763Z",
+      "lastAttemptAt": "2026-12-10T04:08:10.763Z"
     },
     "manna": {
       "fetchStatus": "success",
@@ -60,24 +60,24 @@
     },
     "dawa-qubi": {
       "fetchStatus": "success",
-      "fetchedAt": "2026-12-10T04:03:25.066Z",
-      "lastAttemptAt": "2026-12-10T04:03:25.066Z"
+      "fetchedAt": "2026-12-10T04:08:10.763Z",
+      "lastAttemptAt": "2026-12-10T04:08:10.763Z"
     },
     "schmaus": {
       "fetchStatus": "success",
-      "fetchedAt": "2026-12-10T04:03:25.066Z",
-      "lastAttemptAt": "2026-12-10T04:03:25.066Z"
+      "fetchedAt": "2026-12-10T04:08:10.763Z",
+      "lastAttemptAt": "2026-12-10T04:08:10.763Z"
     },
     "uncle-bapcha": {
       "fetchStatus": "failed",
       "fetchedAt": "2026-12-09T12:33:34.431Z",
-      "lastAttemptAt": "2026-12-10T04:03:25.066Z",
+      "lastAttemptAt": "2026-12-10T04:08:10.763Z",
       "isFallback": true
     },
     "jeongdam": {
       "fetchStatus": "failed",
       "fetchedAt": "2026-12-09T12:33:34.431Z",
-      "lastAttemptAt": "2026-12-10T04:03:25.066Z"
+      "lastAttemptAt": "2026-12-10T04:08:10.763Z"
     }
   }
 }

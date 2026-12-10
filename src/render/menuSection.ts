@@ -176,11 +176,12 @@ export function renderMenuCards(data: AppData, filters: MenuFilters, favorites: 
     <div class="menu-grid grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5">
       ${cafeterias
         .map((c) => {
-          const imageUrl = images[c.id]
+          const storedImageUrl = images[c.id]
           const sourceUrl = sourceUrls[c.id]
           const menuBoardHtml = menuBoards[c.id]
           const menuLink = sourceUrl ?? c.menuLink
           const meta = data.week.menuMeta?.[c.id]
+          const imageUrl = storedImageUrl ? `${storedImageUrl}${storedImageUrl.includes('?') ? '&' : '?'}updated=${encodeURIComponent(meta?.fetchedAt ?? data.week.updatedAt)}` : undefined
           const imagePeriod = meta?.periodStart && meta?.periodEnd ? `${meta.periodStart} ~ ${meta.periodEnd}` : '적용 날짜 미확인'
 
           return `
